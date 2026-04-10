@@ -90,7 +90,7 @@ Agent 每次新会话从零开始，对前一次做了什么一无所知——�
 {
   "project": "{项目名称}",
   "lastSession": {
-    "date": "YYYY-MM-DD",
+    "date": "YYYY-MM-DD HH:mm:ss",
     "summary": "本次会话做了什么",
     "filesModified": ["路径/文件名"],
     "issuesEncountered": ["遇到的问题"],
@@ -109,7 +109,7 @@ Agent 每次新会话从零开始，对前一次做了什么一无所知——�
 ```json
 {
   "project": "{项目名称}",
-  "lastUpdated": "YYYY-MM-DD",
+  "lastUpdated": "YYYY-MM-DD HH:mm:ss",
   "features": [
     {
       "id": "F001",
@@ -131,7 +131,7 @@ Agent 每次新会话从零开始，对前一次做了什么一无所知——�
 详见 [templates/decisions.log](templates/decisions.log)
 
 ```
-[YYYY-MM-DD] DECISION: {标题}
+[YYYY-MM-DD HH:mm:ss] DECISION: {标题}
   CONTEXT: {背景}
   CHOICE: {选择}
   REASON: {原因}
