@@ -2,14 +2,14 @@
 # 每条记录追加到文件末尾，不修改已有记录
 # 格式：
 #
-# [YYYY-MM-DD] DECISION: {决策标题}
+# [YYYY-MM-DD HH:mm:ss] DECISION: {决策标题}
 #   CONTEXT: {为什么需要做这个决策}
 #   CHOICE: {选择了什么方案}
 #   REASON: {为什么选这个方案}
 #   IMPACT: {影响范围}
 # ---
 
-[YYYY-MM-DD] DECISION: 初始化项目持久化记忆
+[YYYY-MM-DD HH:mm:ss] DECISION: 初始化项目持久化记忆
   CONTEXT: 首次在本子系统使用 harness-memory，建立跨会话记忆文件体系
   CHOICE: 创建 .harness/ 目录，包含 progress.json、features.json、decisions.log
   REASON: 确保 Agent 跨会话可以延续上下文，避免每次从零开始

@@ -159,7 +159,7 @@ Agent 每次新会话从零开始，对前一次做了什么一无所知——�
     "nextSteps": ["下次建议做什么"]
   },
   "sessions": [
-    { "date": "YYYY-MM-DD", "summary": "会话摘要" }
+    { "date": "YYYY-MM-DD HH:mm:ss", "summary": "会话摘要" }
   ]
 }
 ```
@@ -222,7 +222,7 @@ Agent 每次新会话从零开始，对前一次做了什么一无所知——�
 # Learnings
 
 ## 踩坑记录
-- [YYYY-MM-DD] {问题描述} → {解决方案}
+- [YYYY-MM-DD HH:mm:ss] {问题描述} → {解决方案}
 
 ## 用户偏好
 - {偏好描述}
