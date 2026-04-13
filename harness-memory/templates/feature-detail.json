@@ -1,0 +1,20 @@
+{
+  "id": "F001",
+  "name": "功能名称",
+  "description": "功能描述",
+  "status": "pending",
+  "priority": "high",
+  "lastUpdated": "",
+  "tasks": [
+    {
+      "layer": "domain",
+      "file": "路径/文件名",
+      "description": "任务描述",
+      "status": "pending"
+    }
+  ],
+  "testSteps": [
+    "测试步骤1",
+    "测试步骤2"
+  ]
+}
